@@ -67,7 +67,7 @@ class CBaoStock(CCommonStockApi):
                 raise Exception("没有获取到数据，注意指数是没有分钟级别数据的！")
             fields = "time,open,high,low,close"
         else:
-            fields = "date,open,high,low,close,volume,amount,turn"
+            fields = "date,open,high,low,close,volume,amount"
         autype_dict = {AUTYPE.QFQ: "2", AUTYPE.HFQ: "1", AUTYPE.NONE: "3"}
         rs = bs.query_history_k_data_plus(
             code=self.code,
